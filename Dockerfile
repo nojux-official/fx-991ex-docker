@@ -37,23 +37,11 @@ COPY ClassWiz_Emulator_Subscription_for_fx-570EX_991EX_Ver.2.01_c.exe /tmp/fx.ex
 #file should be at C:\\Program\ Files\\CASIO\\ClassWiz\ Emulator\ Subscription\\fx-570EX_991EX\ Emulator\\fx-570EX_991EX\ Emulator.exe
 
 
-#docker commit fx fx_calc:latest
-
-docker commit \
-  --change='CMD "wine", "C:\\Program\ Files\\CASIO\\ClassWiz\ Emulator\ Subscription\\fx-570EX_991EX\ Emulator\\fx-570EX_991EX\ Emulator.exe"' \
-  fx fx_calc:latest
-
-
-#-v /tmp/.X11-unix:/tmp/.X11-unix
-#install step
+#
+# docker commit \
+#   --change='CMD ["wine","C:\\Program Files\\CASIO\\ClassWiz Emulator Subscription\\fx-570EX_991EX Emulator\\fx-570EX_991EX Emulator.exe"]' \
+#   fx fx_calc:latest
 
 
-#RUN --mount=type=cache,target=/tmp/.X11-unix \
-#     wine /tmp/fx.exe
-
-# RUN rm /tmp/fx.exe
-
-
-# WORKDIR /app
 
 CMD ["wine", "C:\\Program\ Files\\CASIO\\ClassWiz\ Emulator\ Subscription\\fx-570EX_991EX\ Emulator\\fx-570EX_991EX\ Emulator.exe"]
