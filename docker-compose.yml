@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  fx_calc:
+    image: fx_calc:latest
+    stdin_open: true
+    tty: true
+    environment:
+      - DISPLAY=${DISPLAY}
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
