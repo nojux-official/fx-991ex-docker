@@ -75,6 +75,15 @@ For optimized builds, it's recommended to enable BuildKit. Refer to the [BuildKi
    docker commit fx fx_calc:latest
    ```
 
+## Demo
+
+![FX Calculator Demo](screenshots/image.png)
+
+## But why?
+
+
+I lost my physical CASIO FX-991EX calculator which I used for quite a  time. Got some nostalgic thoughts about it, even though I don't need it anymore, therefore let's build it!
+
 ## Notes
 
 - The emulator requires Wine to run Windows applications
