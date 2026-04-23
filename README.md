@@ -21,7 +21,7 @@ docker-compose up
 ### Using Docker Run
 
 ```bash
-docker run -it --rm -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix fx_calc:latest
+docker run -it --rm -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix geraskalnas/fx_calc:latest
 ```
 
 ## Build Section
@@ -72,7 +72,7 @@ For optimized builds, it's recommended to enable BuildKit. Refer to the [BuildKi
    After successful setup, exit the container and commit it:
 
    ```bash
-   docker commit fx fx_calc:latest
+   docker commit fx geraskalnas/fx_calc:latest
    ```
 
 ## Demo
